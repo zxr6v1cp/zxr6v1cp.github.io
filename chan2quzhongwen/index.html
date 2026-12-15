@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>产2区中文_产2区中文社区_产2区中文资讯</title>
+<meta name="description" content="产2区中文社区官方站点，汇集产2区中文资讯、经验分享、交流讨论与活动信息，定期更新产2区中文实用内容。">
+<meta name="keywords" content="产2区中文,产2区中文社区,产2区中文资讯">
+<meta name="author" content="产2区中文">
+<meta property="og:title" content="产2区中文_产2区中文社区_产2区中文资讯">
+<meta property="og:description" content="产2区中文社区官方站点，汇集产2区中文资讯、经验分享与交流讨论内容。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "产2区中文",
+  "alternateName": "产2区中文社区",
+  "url": "https://www.chan2qu-zhongwen.example/",
+  "description": "产2区中文社区官方网站，提供产2区中文资讯、经验分享与交流讨论。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "产2区中文",
+    "url": "https://www.chan2qu-zhongwen.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#134f63;
+  --brand-light:#e6f2f5;
+  --accent:#e0743a;
+  --accent-light:#fdf0e7;
+  --ink:#152b33;
+  --ink-soft:#4a6068;
+  --line:#d5e3e7;
+  --bg:#f6fafb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,79,99,.10);
+  --shadow-hover:0 14px 34px rgba(19,79,99,.18);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+
+/* 顶部公告 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#eaf6f9;
+  font-size:.86rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar strong{color:#fff;letter-spacing:.04em}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo-mark{
+  display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(145deg,var(--brand),var(--brand-deep));
+  color:#fff;font-size:.95rem;font-weight:800;letter-spacing:0;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .78rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep)}
+.nav a.is-current{background:var(--brand-light);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.search-box{position:relative;margin-left:.6rem}
+.search-box input{
+  width:11.5rem;padding:.46rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);transition:box-shadow .2s,border-color .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.14);outline:none}
+.search-tip{
+  position:absolute;right:0;top:calc(100% + .4rem);min-width:12rem;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  box-shadow:var(--shadow);font-size:.83rem;color:var(--ink-soft);padding:.55rem .7rem;
+  display:none;z-index:70;
+}
+.search-tip.show{display:block}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;color:#f2fbfd;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(224,116,58,.35),transparent 60%),
+    linear-gradient(135deg,#0f4457 0%,#1f6f8b 55%,#2b8aa6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:52px 52px;opacity:.5;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem;
+}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  color:#fff;font-size:.8rem;letter-spacing:.12em;padding:.28rem .8rem;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.6vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:.02em;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffc59c}
+.hero p.lead{font-size:1.02rem;color:#d9eef4;max-width:34rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,116,58,.35)}
+.btn-primary:hover{background:#c85f27;transform:translateY(-2px);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:5.4rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#b9dbe4}
+.hero-visual{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:.9rem;box-shadow:0 22px 50px rgba(6,34,44,.35);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-visual figcaption{font-size:.82rem;color:#cbe6ee;padding:.55rem .3rem .15rem}
+
+/* 通用区块 */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  color:var(--accent);background:var(--accent-light);padding:.22rem .7rem;border-radius:6px;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:.7rem 0 .5rem;letter-spacing:.02em}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.97rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片 */
+.grid{display:grid;gap:1.15rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd8e0}
+.card h3{font-size:1.08rem;margin:.2rem 0 .55rem}
+.card p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.93rem}
+.card .meta{font-size:.8rem;color:#7b949c;margin-top:auto}
+.card-thumb{position:relative;border-radius:10px;overflow:hidden;margin-bottom:.9rem}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand-deep);background:var(--brand-light);border-radius:6px;padding:.15rem .55rem;
+}
+
+/* 特色列表 */
+.feature-list{display:grid;gap:1rem}
+.feature{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  box-shadow:var(--shadow);transition:border-color .2s,box-shadow .2s;
+}
+.feature:hover{border-color:#bcd8e0;box-shadow:var(--shadow-hover)}
+.feature .num{
+  width:2.3rem;height:2.3rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(145deg,var(--brand),var(--brand-deep));color:#fff;font-weight:800;font-size:.95rem;
+}
+.feature h3{margin:.15rem 0 .35rem;font-size:1.02rem}
+.feature p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* 标签筛选 */
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .95rem;font-size:.86rem;cursor:pointer;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag-btn:hover{background:var(--brand-light);color:var(--brand-deep);border-color:#bcd8e0}
+.tag-btn.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{
+  display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);
+  background:var(--brand-light);border-radius:var(--radius);font-size:.93rem;
+}
+.no-result.show{display:block}
+
+/* 文章条 */
+.post{
+  display:flex;flex-direction:column;gap:.6rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.post:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.post h3{margin:0;font-size:1.05rem}
+.post p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.post-actions{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;margin-top:.35rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .8rem;font-size:.84rem;color:var(--ink-soft);
+  cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+}
+.act:hover{background:var(--brand-light);color:var(--brand-deep);border-color:#bcd8e0}
+.act.liked{background:var(--accent-light);color:#b3541f;border-color:#f0c9ab}
+.act.saved{background:var(--brand-light);color:var(--brand-deep);border-color:#a9cfda}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:20rem;padding:0 1.15rem 1.05rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid p{color:var(--ink-soft);font-size:.96rem}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checklist li{position:relative;padding-left:1.7rem;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* 页脚 */
+.site-footer{background:#0f3846;color:#bcd8e0;padding:2.8rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#a9cfda}
+.site-footer a:hover{color:#ffc59c}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8fb3bf;
+}
+.site-footer .logo{color:#fff}
+
+/* 浮动按钮 & Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(19,79,99,.35);opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s,background .2s;z-index:80;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#123a47;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 14px 30px rgba(9,40,50,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(10,38,48,.62);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal.show{display:flex}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:31rem;width:100%;padding:1.6rem;
+  box-shadow:0 26px 60px rgba(6,30,40,.4);position:relative;
+}
+.modal-card h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.modal-card p{color:var(--ink-soft);font-size:.94rem;margin:0 0 .9rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--brand-light);
+  color:var(--brand-deep);width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal-close:hover{background:#cfe6ec}
+.modal label{display:block;font-size:.88rem;font-weight:700;margin:.6rem 0 .28rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-family:inherit;font-size:.93rem;color:var(--ink);
+}
+.modal textarea{min-height:5.5rem;resize:vertical}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.14)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-visual{order:-1}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:9.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .9rem 1rem;
+    gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .search-box{margin:.4rem 0 0}
+  .search-box input{width:100%}
+  .header-inner{position:relative}
+  .g3,.g2{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero h1{font-size:1.7rem}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .topbar .wrap{font-size:.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>产2区中文</strong> · 每周更新行业观察与实用资料</span>
+    <span>本期更新时间：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="产2区中文首页">
+      <span class="logo-mark">产</span>产2区中文
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="is-current">首页</a>
+      <a href="#services">核心内容</a>
+      <a href="#topics">话题专栏</a>
+      <a href="#articles">资讯速览</a>
+      <a href="#faq">常见问答</a>
+      <a href="#about">关于我们</a>
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索产2区中文..." aria-label="站内搜索">
+        <div class="search-tip" id="searchTip"></div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">中文社区 · 长期沉淀</span>
+        <h1 id="heroTitle">产2区中文：把零散经验，整理成<em>看得懂、用得上</em>的中文资料库</h1>
+        <p class="lead">这里汇集产2区中文相关的资讯、方法与实践记录。我们坚持原创梳理、来源可追溯、内容定期复核，让每一次查阅都省时省力。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览话题专栏</a>
+          <a class="btn btn-ghost" href="#about">了解产2区中文</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>320+</b><span>已整理条目</span></div>
+          <div><b>48</b><span>月度更新篇数</span></div>
+          <div><b>12</b><span>长期合作栏目</span></div>
+          <div><b>6</b><span>年中文内容沉淀</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="产2区中文社区的成员围坐交流，桌面上摊开着笔记本与资料">
+        <figcaption>社区成员线下交流现场：围绕产2区中文主题做集中讨论与资料核对。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 核心内容 -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CORE CONTENT</span>
+        <h2 id="servicesTitle">产2区中文服务哪些内容</h2>
+        <p>我们把产2区中文相关工作拆成四条主线：资料整理、方法拆解、案例复盘与社区答疑，每一块都有独立的责任编辑负责跟进。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature">
+          <div class="num">01</div>
+          <div>
+            <h3>资料整理与索引</h3>
+            <p>对产2区中文领域散落在各处的说明文档、术语表与流程记录进行统一编码，建立可检索的中文索引。每条记录标注发布时间、版本号与复核人，读者可以清楚判断内容的新旧程度，避免误用过时口径。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="num">02</div>
+          <div>
+            <h3>方法拆解与步骤说明</h3>
+            <p>把复杂流程拆成可执行的短步骤，配上常见错误提示。产2区中文的很多讨论止步于"结果不错"，我们更关注中间环节：为什么这一步要这样做、换一种做法会付出什么代价。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="num">03</div>
+          <div>
+            <h3>案例复盘与对照</h3>
+            <p>挑选真实场景做正反对照，保留失败样本。产2区中文的内容价值往往藏在差异里：相同的起点，不同的处理顺序，最终结果可能相差很远，复盘正是把这些差异摆到台面上。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="num">04</div>
+          <div>
+            <h3>社区答疑与协作</h3>
+            <p>每周固定时间集中回答读者提问，高频问题沉淀为归档条目。产2区中文社区鼓励提问时附上背景与已尝试的方法，这样回答者能给出真正贴合的判断，而不是泛泛而谈。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 话题专栏：标签筛选 -->
+  <section id="topics" class="alt-bg" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">TOPICS</span>
+        <h2 id="topicsTitle">产2区中文话题专栏</h2>
+        <p>按标签筛选感兴趣的方向，每个专栏都由常驻编辑持续更新。点击标签即可快速过滤下方内容卡片。</p>
+      </div>
+
+      <div class="tags" id="tagBar" role="group" aria-label="话题标签筛选">
+        <button class="tag-btn is-active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="入门">入门指引</button>
+        <button class="tag-btn" data-tag="术语">术语通俗话</button>
+        <button class="tag-btn" data-tag="案例">案例复盘</button>
+        <button class="tag-btn" data-tag="工具">工具与方法</button>
+        <button class="tag-btn" data-tag="活动">社区活动</button>
+      </div>
+
+      <div class="grid g3" id="topicGrid">
+        <article class="card" data-tag="入门">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="产2区中文入门指引资料平铺在桌面，旁边放着便签与笔">
+          </div>
+          <span class="badge">入门指引</span>
+          <h3>第一次接触产2区中文，先看这三件事</h3>
+          <p>刚进入这个领域常见两个误区：一上来就找最全的资料，或者照着他人经验直接照搬。入门阶段更有效的方式是先弄清基本概念之间的从属关系，再挑一个最小可运行的场景动手。</p>
+          <span class="meta">编辑：林砚 · 更新 2026-11</span>
+        </article>
+
+        <article class="card" data-tag="术语">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="书桌上摊开的手写笔记，用于记录产2区中文术语解释">
+          </div>
+          <span class="badge">术语通俗话</span>
+          <h3>把产2区中文里的中文术语讲成人话</h3>
+          <p>很多术语听起来吓人，其实是对同一件事的不同叫法。我们用"它解决什么问题—它长什么样—什么时候用不上"的三段式来解释，读完能记住，也能拿去跟别人讲清楚。</p>
+          <span class="meta">编辑：周予 · 更新 2026-10</span>
+        </article>
+
+        <article class="card" data-tag="案例">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="小组围绕白板讨论产2区中文案例复盘，白板上贴着多张彩色便签">
+          </div>
+          <span class="badge">案例复盘</span>
+          <h3>一次判断失误带来的连锁反应</h3>
+          <p>某次讨论中，团队过早确认了一个中间结论，导致后续三轮核对全部返工。复盘并不是为了追责，而是找出"在哪一步本可以停下来验证一次"，这条经验后来被写进了我们的检查清单。</p>
+          <span class="meta">编辑：陈屿 · 更新 2026-09</span>
+        </article>
+
+        <article class="card" data-tag="工具">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="笔记本电脑屏幕显示产2区中文资料整理时的表格与清单">
+          </div>
+          <span class="badge">工具与方法</span>
+          <h3>用一张表管住产2区中文资料版本</h3>
+          <p>版本混乱是最容易被低估的成本。我们在长期维护中用一张字段固定的表格记录来源、责任人、生效日期与替代关系，配合简单的颜色标记，就能避免大量重复劳动。</p>
+          <span class="meta">编辑：许朝 · 更新 2026-11</span>
+        </article>
+
+        <article class="card" data-tag="活动">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="产2区中文社区活动现场，参与者围桌记录讨论要点">
+          </div>
+          <span class="badge">社区活动</span>
+          <h3>冬季小型共读会的组织心得</h3>
+          <p>共读会不求人多，八到十二人最合适。我们把阅读材料提前三天发放，现场只做两件事：互相讲一遍自己的理解，以及记录未被解决的问题。会后当天整理纪要，效率最高。</p>
+          <span class="meta">编辑：顾棠 · 更新 2026-12</span>
+        </article>
+
+        <article class="card" data-tag="入门">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="两位学习者在讨论产2区中文入门问题，面前是打开的笔记本">
+          </div>
+          <span class="badge">入门指引</span>
+          <h3>如何提一个容易被回答的问题</h3>
+          <p>提问质量直接影响得到的答复。带上你的背景、目标、已经做过的尝试和卡住的位置，回答者才能真正理解你的处境。产2区中文社区把这套写法整理成了固定模板。</p>
+          <span class="meta">编辑：林砚 · 更新 2026-10</span>
+        </article>
+
+        <article class="card" data-tag="案例">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=700&q=70" alt="桌面上摊开的多份打印材料，用于产2区中文案例对照分析">
+          </div>
+          <span class="badge">案例复盘</span>
+          <h3>把返工次数从七次降到两次</h3>
+          <p>关键在于把"确认"提前。我们在每个阶段结束时就做一次小范围对齐，而不是攒到最后统一检查。改动看似增加了沟通成本，实际总体耗时明显下降。</p>
+          <span class="meta">编辑：陈屿 · 更新 2026-08</span>
+        </article>
+
+        <article class="card" data-tag="工具">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="空白笔记本与钢笔，旁边是产2区中文内容写作时用的提纲纸">
+          </div>
+          <span class="badge">工具与方法</span>
+          <h3>资料归档的命名约定比工具更重要</h3>
+          <p>换过几种管理工具之后我们确认，决定效率的其实是命名与分类约定。统一前缀、统一日期格式、统一版本后缀之后，查找时间直接缩短，产2区中文的协作也顺畅许多。</p>
+          <span class="meta">编辑：许朝 · 更新 2026-11</span>
+        </article>
+
+        <article class="card" data-tag="活动">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=70" alt="产2区中文社区线上交流画面，多人视频窗口中正在分享资料">
+          </div>
+          <span class="badge">社区活动</span>
+          <h3>线上答疑的节奏怎么把握</h3>
+          <p>线上活动最容易拖时间。我们的做法是提前收集问题并归类，现场按类别集中回答，每个问题限时两分钟，未展开的内容会后补成文字条目，保证既不冷场也不跑偏。</p>
+          <span class="meta">编辑：顾棠 · 更新 2026-12</span>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">当前标签下暂无内容，请切换其他话题标签。</p>
+    </div>
+  </section>
+
+  <!-- 资讯速览 -->
+  <section id="articles" aria-labelledby="articlesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">UPDATES</span>
+        <h2 id="articlesTitle">产2区中文资讯速览</h2>
+        <p>近期更新与讨论摘要，点一下就可以给出你的态度，也可以收藏稍后再读。</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="post">
+          <span class="badge">观察</span>
+          <h3>中文资料的价值在于可复核</h3>
+          <p>产2区中文社区在整理内容时越来越强调可复核性：结论后面跟着来源与日期，读者不必全盘接受，而可以顺着线索自行判断。这种写法的阅读速度会慢一点，但长期看更耐用。</p>
+          <div class="post-actions">
+            <button class="act like-btn" data-count="46"><span>👍 赞</span><b>46</b></button>
+            <button class="act save-btn"><span>☆ 收藏</span></button>
+            <button class="act copy-btn">🔗 复制链接</button>
+            <button class="act share-btn">📤 分享</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <span class="badge">答疑</span>
+          <h3>回答新人提问时先反问什么</h3>
+          <p>直接给答案容易让人产生误解，因为它往往忽略了前提条件。更有帮助的做法是先确认对方的场景与约束，再判断哪些经验适用、哪些需要提醒。产2区中文社区的答疑模板也按这个思路设计。</p>
+          <div class="post-actions">
+            <button class="act like-btn" data-count="32"><span>👍 赞</span><b>32</b></button>
+            <button class="act save-btn"><span>☆ 收藏</span></button>
+            <button class="act copy-btn">🔗 复制链接</button>
+            <button class="act share-btn">📤 分享</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <span class="badge">方法</span>
+          <h3>把长流程拆成可以停下来检查的段落</h3>
+          <p>流程越长越需要在中间设检查点。我们建议每完成一个独立段落就回看一次目标是否仍然一致，这比到最后统一检查更能发现问题，也能避免大量返工。产2区中文的资料整理流程同样遵循这个原则。</p>
+          <div class="post-actions">
+            <button class="act like-btn" data-count="28"><span>👍 赞</span><b>28</b></button>
+            <button class="act save-btn"><span>☆ 收藏</span></button>
+            <button class="act copy-btn">🔗 复制链接</button>
+            <button class="act share-btn">📤 分享</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <span class="badge">社区</span>
+          <h3>为什么我们保留失败案例</h3>
+          <p>成功经验容易被复制到不适合的场景，失败案例反而能提醒边界在哪里。产2区中文社区在整理内容时会有意识保留一部分未达预期的记录，让读者看到决策过程中哪些判断被推翻了。</p>
+          <div class="post-actions">
+            <button class="act like-btn" data-count="51"><span>👍 赞</span><b>51</b></button>
+            <button class="act save-btn"><span>☆ 收藏</span></button>
+            <button class="act copy-btn">🔗 复制链接</button>
+            <button class="act share-btn">📤 分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">产2区中文常见问答</h2>
+        <p>整理自读者提问中最常出现的几个问题，点击标题展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产2区中文的内容多久更新一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>专栏内容按月更新，资讯速览按周补充。每条条目都会标注最后复核日期，如果长期没有变化，我们会在页面上明确说明，而不是悄悄换成新的日期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我是新手，应该从哪里开始看？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议先读"入门指引"标签下的两篇内容，建立基本概念之间的联系，再从"术语通俗话"里挑几个关键词对照理解。不要一开始就追求读完所有资料，那样很容易停在收藏夹里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与产2区中文社区的讨论？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>我们提供投稿与提问两个入口。提问时建议附上背景与已尝试的方法，这样答复会更贴合你的实际情况；投稿则会由编辑团队做事实核对与文字整理后再发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的案例是真实发生的吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>案例来自社区成员的实际经历，出于隐私考虑会做必要的脱敏处理。我们会保留关键决策点与结果对照，去掉与结论无关的个人信息，方便读者理解其中的逻辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容可以转载吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>欢迎在注明来源的前提下非商业转载。若用于培训或内部资料，建议同时保留更新日期，因为产2区中文的部分条目会随实际情况调整，转载页面上的日期能帮助读者判断时效性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="aboutTitle">关于产2区中文</h2>
+        <p>一支以中文写作为主的编辑小组，和一群愿意把经验讲清楚的社区成员。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=70" alt="产2区中文编辑部成员在长桌两侧讨论稿件，桌上有笔记本电脑与打印稿">
+          <figcaption>编辑部每周一次的稿件复核会，逐条核对来源与时效。</figcaption>
+        </figure>
+        <div>
+          <p>产2区中文起步于六年前的一份共享文档。当时几个人把自己踩过的坑记下来，方便后来查阅，没想到文档越写越长，参与的人也逐渐变多。今天它仍然保持同样的底色：内容优先说清"为什么"，其次才谈"怎么做"。</p>
+          <p>我们的编辑原则有三条：一是每条资料都保留来源与日期，二是涉及判断的内容区分事实与观点，三是宁可留白也不含糊其辞。产2区中文不是资讯聚合站，更像是一份持续修订的中文参考手册。</p>
+          <ul class="checklist">
+            <li>每周固定复核，避免信息过期仍在传播</li>
+            <li>案例保留失败样本，说明适用边界</li>
+            <li>术语用中文解释，不依赖英文原词兜底</li>
+            <li>读者提问进入归档，反复被问到的问题会重写</li>
+          </ul>
+          <div class="hero-actions" style="margin-top:1.4rem">
+            <button class="btn btn-primary" id="joinBtn" style="border:0">加入交流</button>
+            <button class="btn btn-ghost" id="reportBtn" style="border-color:#bcd8e0;color:#134f63;background:#e6f2f5">内容反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:.7rem"><span class="logo-mark">产</span>产2区中文</div>
+        <p style="margin:0;color:#9dc0cb">产2区中文社区官方站点，持续整理与产2区中文相关的中文资料、方法与案例，欢迎标注来源后转载。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#services">核心内容</a></li>
+          <li><a href="#topics">话题专栏</a></li>
+          <li><a href="#articles">资讯速览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#topics">入门指引</a></li>
+          <li><a href="#topics">术语通俗话</a></li>
+          <li><a href="#topics">案例复盘</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#about">编辑部介绍</a></li>
+          <li><a href="#faq">投稿与提问说明</a></li>
+          <li><a href="#about">内容纠错入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 产2区中文 · 保留所有权利</span>
+      <span>最近复核：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-card">
+    <button class="modal-close" data-close aria-label="关闭">✕</button>
+    <h3 id="joinTitle">加入产2区中文交流</h3>
+    <p>填写常用邮箱，我们会把近期的更新摘要和活动通知发送给你。信息仅用于内容推送，可随时回复退订。</p>
+    <form id="joinForm">
+      <label for="joinEmail">邮箱地址</label>
+      <input type="email" id="joinEmail" placeholder="name@example.com" required>
+      <label for="joinNote">想关注的栏目（可选）</label>
+      <textarea id="joinNote" placeholder="例如：入门指引、案例复盘"></textarea>
+      <button class="btn btn-primary" type="submit" style="margin-top:1rem">提交</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <button class="modal-close" data-close aria-label="关闭">✕</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>发现表述不准确、来源缺失或时间过期？告诉我们具体位置，编辑会在复核后处理。</p>
+    <form id="reportForm">
+      <label for="reportText">反馈内容</label>
+      <textarea id="reportText" placeholder="请描述问题所在与您的判断依据" required></textarea>
+      <button class="btn btn-primary" type="submit" style="margin-top:1rem">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索前端反馈 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var keywordMap = [
+    {k:'入门', t:'入门指引：如何提一个容易被回答的问题'},
+    {k:'术语', t:'术语通俗话：把中文术语讲成人话'},
+    {k:'案例', t:'案例复盘：把返工次数从七次降到两次'},
+    {k:'工具', t:'工具与方法：资料归档的命名约定'},
+    {k:'活动', t:'社区活动：冬季小型共读会的组织心得'},
+    {k:'提问', t:'FAQ：我是新手应该从哪里开始看'},
+    {k:'转载', t:'FAQ：内容可以转载吗'},
+    {k:'更新', t:'资讯速览：中文资料的价值在于可复核'}
+  ];
+  searchInput.addEventListener('input', function(){
+    var v = searchInput.value.trim();
+    if(!v){
+      searchTip.classList.remove('show');
+      searchTip.textContent = '';
+      return;
+    }
+    var hits = keywordMap.filter(function(item){
+      return item.k.indexOf(v) > -1 || item.t.indexOf(v) > -1;
+    });
+    if(hits.length === 0){
+      return;
+    }
+    searchTip.textContent = '建议查看：' + hits[0].t;
+    searchTip.classList.add('show');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var v = searchInput.value.trim();
+      if(!v){ showToast('请输入要搜索的关键词'); return; }
+      showToast('正在为你查找「' + v + '」相关内容');
+      searchTip.classList.remove('show');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!searchTip.contains(e.target) && e.target !== searchInput){
+      searchTip.classList.remove('show');
+    }
+  });
+
+  /* 标签筛选 */
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var noResult = document.getElementById('noResult');
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'), function(b){
+      b.classList.remove('is-active');
+    });
+    btn.classList.add('is-active');
+    var tag = btn.dataset.tag;
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (tag === 'all') || (card.dataset.tag === tag);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var b = likeBtn.querySelector('b');
+      var num = parseInt(likeBtn.dataset.count, 10);
+      if(likeBtn.classList.contains('liked')){
+        num = num - 1;
+        likeBtn.classList.remove('liked');
+        likeBtn.querySelector('span').textContent = '👍 赞';
+        showToast('已取消点赞');
+      }else{
+        num = num + 1;
+        likeBtn.classList.add('liked');
+        likeBtn.querySelector('span').textContent = '👍 已赞';
+        showToast('感谢你的认可');
+      }
+      likeBtn.dataset.count = num;
+      b.textContent = num;
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var on = saveBtn.classList.toggle('saved');
+      saveBtn.querySelector('span').textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可再看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = location.href.split('#')[0] + '#articles';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('链接已复制到剪贴板');
+      }
+      return;
+    }
+    var shareBtn = e.target.closest('.share-btn') || e.target.closest('.act.copy-btn');
+    if(e.target.closest('.share-btn')){
+      showToast('已生成分享提示，可发送给朋友一起看');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    joinModal.classList.add('show');
+    document.getElementById('joinEmail').focus();
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    reportModal.classList.add('show');
+    document.getElementById('reportText').focus();
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.closest('.modal').classList.remove('show');
+    });
+  });
+  [joinModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) m.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      joinModal.classList.remove('show');
+      reportModal.classList.remove('show');
+    }
+  });
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    joinModal.classList.remove('show');
+    this.reset();
+    showToast('已收到你的信息，近期摘要将发送到邮箱');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    reportModal.classList.remove('show');
+    this.reset();
+    showToast('反馈已提交，感谢你帮助我们改进内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var target = a.getAttribute('href');
+      if(current && target === '#' + current){
+        a.classList.add('is-current');
+      }else if(target !== '#top'){
+        a.classList.remove('is-current');
+      }
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
